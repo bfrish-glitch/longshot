@@ -1,0 +1,12 @@
+{
+  "appId": "com.bfrish.longshot",
+  "appName": "Longshot 3D",
+  "webDir": "www",
+  "backgroundColor": "#0b0e0c",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0b0e0c",
+    "scrollEnabled": false,
+    "allowsLinkPreview": false
+  }
+}

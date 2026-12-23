@@ -10,7 +10,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
-<style>[hidden]{display:none!important}</style>
+<style>[hidden]{display:none!important}.native #lbSec{display:none!important}</style>
 <title>Longshot 3D</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -437,6 +437,7 @@ h3.ok{color:var(--amber)} h3.bad{color:var(--red)}
 <script src="vendor/three.min.js"></script>
 <script src="vendor/GLTFLoader.js"></script>
 <script src="vendor/SkeletonUtils.js"></script>
+<script src="js/native.js"></script>
 <script src="js/assets.js"></script>
 <script src="js/config.js"></script>
 <script src="js/render.js"></script>
@@ -457,6 +458,6 @@ h3.ok{color:var(--amber)} h3.bad{color:var(--red)}
 
 <script>
 /* offline: cache every file on first visit, then serve from the cache (works with no signal) */
-if('serviceWorker' in navigator) addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+if('serviceWorker' in navigator&&!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())) addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
 </body></html>
